@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Family Game Night</title>
+  <meta name="description" content="Party games for the whole family that work with no internet. Charades, draw and guess, trivia, bingo, classic board games, and party tools.">
+  <meta name="theme-color" content="#1e6f4b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Game Night">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <header class="app-header" id="header">
+    <button class="icon-btn spacer" aria-hidden="true" tabindex="-1"></button>
+    <h1>Family Game Night</h1>
+    <button class="icon-btn" id="settings-btn" aria-label="Settings">⚙️</button>
+  </header>
+  <main id="view" aria-live="polite"></main>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <script src="js/data/words.js"></script>
+  <script src="js/data/trivia.js"></script>
+  <script src="js/data/wyr.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/home.js"></script>
+  <script src="js/games/actout.js"></script>
+  <script src="js/games/draw.js"></script>
+  <script src="js/games/trivia.js"></script>
+  <script src="js/games/wyr.js"></script>
+  <script src="js/games/bingo.js"></script>
+  <script src="js/games/tictactoe.js"></script>
+  <script src="js/games/connect4.js"></script>
+  <script src="js/games/memory.js"></script>
+  <script src="js/tools/spinner.js"></script>
+  <script src="js/tools/teams.js"></script>
+  <script src="js/tools/scoreboard.js"></script>
+  <script src="js/tools/timer.js"></script>
+  <script src="js/tools/dice.js"></script>
+  <script>FGN.start();</script>
+</body>
+</html>
